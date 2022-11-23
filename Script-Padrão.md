@@ -1,6 +1,6 @@
 # **1. Objetivo**
 ---
-Este **template** tem por objetivo o **auxílio** e **padronização** da automação com framework XYZ. A correta utilização possibilita vantagens como:
+Este **template** tem por objetivo o **auxílio** e **padronização** da automação com Robot Framework com Python. A correta utilização possibilita vantagens como:
 
 - **Aumento da produtividade**;
 
