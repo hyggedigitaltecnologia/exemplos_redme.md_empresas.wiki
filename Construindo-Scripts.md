@@ -59,7 +59,7 @@ Toda **_keyword_** deve conter a _**TAG**_ <code>[Documentation]</code>, e uma b
 **_Exemplo:_**
 ```
 Validate Login
-  [Documentation]  Author: Thiago Benites
+  [Documentation]  Author: Jhonattan Gomes
   ...              Description: Realiza a validação todas as validações do login.
   ...              ${str_user}: Usuário do sistema.
   ...              ${str_pwd}: Senha do sistema.
@@ -68,8 +68,6 @@ Validate Login
 # **6. Components**
 Crie uma pasta com o nome do sistema alvo, utilizando apenas caracteres **_minúsculos_**, separando as palavras com **_underline_**.
 
-> ![image](https://user-images.githubusercontent.com/104523199/203467396-04359603-114d-4b16-ad4c-7c485fde4885.png)
-
 O componente deve ter o nome de uma tela ou módulo e deve ser construído de forma que atenda todas as funcionalidades. Tente sempre manter uma lógica simples e _**"blindada"**_, sempre construindo **_métodos_** e **_keywords_** com tratamento de erros.
 
 # **7. Libraries**
@@ -77,7 +75,7 @@ O componente deve ter o nome de uma tela ou módulo e deve ser construído de fo
 As bibliotecas **_Python_** devem ser criadas na pasta _**libraries**_ do projeto, somente com caracteres **_minúsculos_**, separando as palavras com **_underline_**. O nome deve fazer sentido levando em consideração os métodos que serão criados na biblioteca. Toda biblioteca deve ter ter um cabeçalho contendo **_"Autor"_** e **_"Descrição"_**.
 ``` python
 """
-Author: Thiago Benites
+Author: Jhonattan Gomes
 Description: Métodos de interação via linha de comando.
 """
 import os
@@ -87,7 +85,7 @@ import os
 O nome dos métodos devem ser criados utilizando somente com letras**_minúsculas_**, separando as palavras com **_underline_**. O nome deve fazer sentido levando em consideração a funcionalidade do método.
 ``` python
 """
-Author: Thiago Benites
+Author: Jhonattan Gomes
 Description: Executa linha de comando.
 str_cmd: Linha de comando que sera executada.
 """
@@ -100,10 +98,7 @@ def run_command_lines(str_cmd):
 Na pasta **_"pages"_** devem ser armazenados os arquivos de **_"page objects"_** com o mapeamento de todos os elementos dos **_components_**.
 A estrutura segue o mesmo padrão da pasta **_components_**.
 
-> ![image](https://user-images.githubusercontent.com/104523199/203467426-5ad0351d-0d98-4e24-9b94-f067687e14e8.png)
-
 O nome do arquivo deve seguir o padrão ``componente_page.robot``.
-> ![image](https://user-images.githubusercontent.com/104523199/203467446-21ad48d3-57da-4f94-b46a-26e7306b05d5.png)
 
 ## **8.1. Variáveis Page Objects**
 A variável de elemento deve seguir o modelo ``sistema_componente_elemento_nome``.
@@ -112,21 +107,21 @@ A variável de elemento deve seguir o modelo ``sistema_componente_elemento_nome`
 
 | **Elemento** | **HTML** | **Tipo** | **Exemplo**                          |
 |--            |--        |--        |--                                    |
-| lbl 	       | label    | -        | ``${ionica_cadastro_lbl_matricula}`` |
-| txt          | input    | text	 | ``${ionica_login_txt_user}``         |
-| chk          | input    | checkbox | ``${ionica_login_chk_esqueci_senha}``|
-| rdo 	       | input    | radio    | ``${ionica_cadastro_rdo_sexo}``      |
-| txa 	       | input    | textarea | ``${ionica_contato_txa_msg}``        |
-| cbo 	       | select   | -        | ``${ionica_cadastro_cbo_estado}``    |
-| btn 	       | button   | -        | ``${ionica_login_btn_entrar}``       |
-| lnk 	       | a        | -        | ``${ionica_login_lnk_google}``       |
-| spn          | span     | -        | ``${ionica_login_spn_msg_erro}``     |
-| prg          | p        | -        | ``${ionica_home_prg_bem_vindo}``     |
-| div          | div      | -        | ``${ionica_home_div_logo}``          |
-| frm 	       | form     | -        | ``${ionica_cadastro_frm_aluno}``     |
-| fra 	       | frame    | -        | ``${ionica_aula_fra_video}``         |
-| lst          | ul       | -        | ``${ionica_consulta_lst_notas}``     |
-| tbl 	       | table    | -        | ``${ionica_consulta_tbl_aluno}``     |
+| lbl 	       | label    | -        | ``${project_cadastro_lbl_matricula}`` |
+| txt          | input    | text	 | ``${project_login_txt_user}``         |
+| chk          | input    | checkbox | ``${project_login_chk_esqueci_senha}``|
+| rdo 	       | input    | radio    | ``${project_cadastro_rdo_sexo}``      |
+| txa 	       | input    | textarea | ``${project_contato_txa_msg}``        |
+| cbo 	       | select   | -        | ``${project_cadastro_cbo_estado}``    |
+| btn 	       | button   | -        | ``${project_login_btn_entrar}``       |
+| lnk 	       | a        | -        | ``${project_login_lnk_google}``       |
+| spn          | span     | -        | ``${project_login_spn_msg_erro}``     |
+| prg          | p        | -        | ``${project_home_prg_bem_vindo}``     |
+| div          | div      | -        | ``${project_home_div_logo}``          |
+| frm 	       | form     | -        | ``${project_cadastro_frm_aluno}``     |
+| fra 	       | frame    | -        | ``${project_aula_fra_video}``         |
+| lst          | ul       | -        | ``${project_consulta_lst_notas}``     |
+| tbl 	       | table    | -        | ``${project_consulta_tbl_aluno}``     |
 | etc...                                                                    |
 
 # **9. Resources**
@@ -136,19 +131,12 @@ Todas as bibliotecas personalizadas devem ser criadas ser criadas nesta pasta, a
 ## **9.1. Dependencies**
 Bibliotecas, componentes e page objects, devem ser chamados no arquivo ``dependencies.robot``, afim facilitar eventual manutenção.
 
-> ![image](https://user-images.githubusercontent.com/104523199/203467467-c9fefb5b-9d68-45f2-b80f-3cd2bbd576f8.png)
-
 # **10. Config**
 ---
 Bibliotecas Robotframework oficiais, personalizadas em Python, devem ser chamadas no arquivo ``config.robot``.
 
-> ![image](https://user-images.githubusercontent.com/104523199/203467497-99073a2a-9baa-4cd1-9aa9-264a4da75fe0.png) 
-
 ## **10.1. Ambientes (ENV)**
 As **URLs** de ambiente devem ser registradas na variável com padrão ``&{ENV_SISTEMA}``.
 
-> ![image](https://user-images.githubusercontent.com/104523199/203467528-af7ad810-4997-4223-b9b7-f7175588d40a.png)
-
 ## **10.2. Browser capabilities**
 Os capabilities do browser devem ser cadastrados na variavel ``${CAPABILITES}``.
-> ![image](https://user-images.githubusercontent.com/104523199/203467539-53dbff9c-a913-4d7c-b6c3-3476ab468628.png)
