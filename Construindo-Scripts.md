@@ -23,7 +23,7 @@ ${str_email}
 
 O nome das variáveis devem conter apenas letras **_maiúsculas_**, podendo ser formado por letras e números, espaços entre as palavras devem ser preenchidos com **_underline_** respeitando o formato _**tipo_nome**_.
 ```
-${STR_FRONT_ENV_HML}  https://app.souionica.com.br/
+${STR_FRONT_ENV_HML}  https://app.project.com.br/
 ```
 # **3. Comentários**
 ---
